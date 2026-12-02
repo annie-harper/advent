@@ -24,3 +24,7 @@ bundle exec rspec  # specs
 bundle exec rake   # specs + RuboCop
 bundle exec guard  # rerun specs on save
 ```
+
+## Solutions
+- `Day 1`: `Part 1` - 145344468
+- `Day 1`: `Part 2` - 11290448
