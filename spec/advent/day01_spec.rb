@@ -3,17 +3,15 @@
 RSpec.describe Advent::Day01 do
   subject(:solver) { described_class.new(Advent.input(1, "sample")) }
 
-  describe "#part1" do
-    it "solves the sample" do
-      pending "fill in the expected answer from the puzzle"
-      expect(solver.part1).to eq(nil)
+  describe "#parse_lines" do
+    it "returns the duplicates" do
+      expect(solver.parse_lines).to include(699, 227, 916)
     end
   end
 
-  describe "#part2" do
-    it "solves the sample" do
-      pending "fill in the expected answer from the puzzle"
-      expect(solver.part2).to eq(nil)
+  describe "#product" do
+    it "returns the product of the duplicates" do
+      expect(solver.product).to eq(145344468)
     end
   end
 end
