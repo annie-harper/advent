@@ -1,1 +1,7 @@
-*.txt
+# Advent of Code asks that puzzle inputs and text are not published
+/inputs/*.txt
+/inputs/*.md
+
+/.bundle/
+/vendor/bundle/
+.rspec_status
